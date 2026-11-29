@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.1.8](https://github.com/shamaton/msgpackgen/compare/v1.1.7...v1.1.8) - 2026-11-29
+
+### 🔧 Maintenance
+- chore(deps): bump github.com/shamaton/msgpack/v3 from 3.2.7 to 3.2.8 in the gomod group by @dependabot[bot] in https://github.com/shamaton/msgpackgen/pull/98
+- chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 by @dependabot[bot] in https://github.com/shamaton/msgpackgen/pull/97
+- chore(deps): bump github/codeql-action/upload-sarif from 3ea37a44b6e4e6847c46edae209410d258d548d1 to 776237d428f23fefc3d9e0fe1962921cbcd53e17 by @dependabot[bot] in https://github.com/shamaton/msgpackgen/pull/100
+
 ## [v1.1.7](https://github.com/shamaton/msgpackgen/compare/v1.1.6...v1.1.7) - 2026-11-15
 
 ### 🔧 Maintenance
